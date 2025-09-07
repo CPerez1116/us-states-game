@@ -1,4 +1,4 @@
-# 🇺🇸 U.S. States Game (Python)
+#U.S. States Game (Python)
 
 A fun and educational Python game that helps users **learn all 50 U.S. states**.  
 Using the Turtle graphics library, players can guess states on a blank U.S. map and track their progress.
